@@ -254,5 +254,11 @@
     "repo": "ab-test-checkout-analysis",
     "sent": false,
     "error": "'SMTP_USER'"
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "chicago-divvy-lakehouse-aws",
+    "sent": false,
+    "error": "SMTP_USER/SMTP_PASS not set in this environment"
   }
 ]
