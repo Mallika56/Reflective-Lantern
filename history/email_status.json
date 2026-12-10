@@ -278,5 +278,11 @@
     "repo": "Mallika56.github.io",
     "sent": false,
     "error": "'SMTP_USER'"
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "olist-ecommerce-dbt",
+    "sent": false,
+    "error": "SMTP_USER/SMTP_PASS not set in this environment"
   }
 ]
