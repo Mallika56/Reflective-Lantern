@@ -290,5 +290,11 @@
     "repo": "olist-ecommerce-dbt",
     "sent": false,
     "error": "SMTP_USER/SMTP_PASS not set in this environment"
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "chicago-divvy-lakehouse-aws",
+    "sent": false,
+    "error": "'SMTP_USER'"
   }
 ]
