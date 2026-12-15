@@ -296,5 +296,11 @@
     "repo": "chicago-divvy-lakehouse-aws",
     "sent": false,
     "error": "'SMTP_USER'"
+  },
+  {
+    "date": "2026-12-15",
+    "repo": "chicago-divvy-lakehouse-aws",
+    "sent": false,
+    "error": "[Errno -2] Name or service not known"
   }
 ]
