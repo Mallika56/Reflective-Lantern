@@ -350,5 +350,11 @@
     "repo": "learner-attrition-radar",
     "sent": false,
     "error": "SMTP_USER/SMTP_PASS not set in this environment \u2014 no SMTP attempt made"
+  },
+  {
+    "date": "2026-12-28",
+    "repo": "olist-ecommerce-dbt",
+    "sent": false,
+    "error": "[Errno -2] Name or service not known"
   }
 ]
