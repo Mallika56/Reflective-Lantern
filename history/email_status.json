@@ -356,5 +356,11 @@
     "repo": "olist-ecommerce-dbt",
     "sent": false,
     "error": "[Errno -2] Name or service not known"
+  },
+  {
+    "date": "2026-12-29",
+    "repo": "ab-test-checkout-analysis",
+    "sent": false,
+    "error": "SMTP_USER/SMTP_PASS not set in this environment"
   }
 ]
